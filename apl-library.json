@@ -1,0 +1,20 @@
+{
+  "name": "flet_desktop",
+  "package": "flet-desktop",
+  "version": "1.0.0",
+  "title": "مكتبة flet_desktop للغة APL",
+  "description": "مكتبة flet_desktop للغة APL. كلمات عربية للغة APL تلف حزمة flet_desktop.",
+  "entry": "flet_desktop_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flet-desktop"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flet_desktop"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flet_desktop"
+}
