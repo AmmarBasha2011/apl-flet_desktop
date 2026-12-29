@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة flet_desktop للغة APL
 
 مكتبة flet_desktop للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flet_desktop`.
